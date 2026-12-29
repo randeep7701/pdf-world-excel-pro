@@ -1,0 +1,6 @@
+{
+  "name": "A1 Pro",
+  "description": "All-in-one Word, Excel, and PowerPoint mobile office suite with A1 Pro branding, real OOXML import/export, live formulas, and PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
